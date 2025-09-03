@@ -1,13 +1,13 @@
 {
 	"name": "forget-about-this-site-v3",
-	"version": "2.0.0",
+	"version": "3.0.0",
 	"description": "Browser page action button that deletes cookies, local storage, browsing history and download history for the website you’re visiting.",
 	"main": "npm run build",
 	"config": {
 		"webpack": "webpack --devtool source-map --config webpack.config.ts"
 	},
 	"scripts": {
-		"lint": "eslint --ext .ts,.tsx --fix .",
+		"lint": "eslint --ext .ts,.tsx,.js,.json --fix .",
 		"format": "prettier --write .",
 		"tag": "git tag $npm_package_version --force && git push origin $npm_package_version --force",
 		"build": "npm run firefox.build && npm run chrome.build",

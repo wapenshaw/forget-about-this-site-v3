@@ -1,6 +1,8 @@
 {
     "recommendations": [
         "cezaraugusto.vscode-chrome-extesion-manifest-json-schema",
-        "aaravb.chrome-extension-developer-tools"
+        "aaravb.chrome-extension-developer-tools",
+        "esbenp.prettier-vscode",
+        "dbaeumer.vscode-eslint"
     ]
 }
