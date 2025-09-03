@@ -4,8 +4,8 @@ Browser page action button that deletes cookies, local storage, browsing history
 
 ## Add to your browser
 
- - [Mozilla Firefox](https://addons.mozilla.org/addon/forget-about-this-site/)
- - [Google Chrome](https://chrome.google.com/webstore/detail/forget-about-this-site/okiohagmnigihpbleoloddfldckiknea)
+- [Mozilla Firefox](https://addons.mozilla.org/addon/forget-about-this-site/)
+- [Google Chrome](https://chrome.google.com/webstore/detail/forget-about-this-site/okiohagmnigihpbleoloddfldckiknea)
 
 ## Options
 
@@ -24,3 +24,4 @@ npm run firefox.build
 
 # Build for Chrome
 npm run chrome.build
+```
