@@ -26,7 +26,7 @@ const config: webpack.Configuration = {
     removeAvailableModules: true,
   },
   resolve: {
-    extensions: [".ts"],
+    extensions: [".ts", ".js", ".json"],
   },
   module: {
     rules: [
@@ -58,13 +58,13 @@ const config: webpack.Configuration = {
       ],
       verbose: false,
     }),
-    new webpack.EnvironmentPlugin([
-      "BROWSER",
-      "npm_package_name",
-      "npm_package_version",
-      "npm_package_description",
-      "npm_package_homepage",
-    ]),
+    new webpack.EnvironmentPlugin({
+      BROWSER: "",
+      npm_package_name: "",
+      npm_package_version: "",
+      npm_package_description: "",
+      npm_package_homepage: "",
+    }),
     new MiniCssExtractPlugin({
       filename: "[name].css",
     }),
