@@ -1,55 +1,61 @@
 {
-  "name": "forget-about-this-site-v3",
-  "version": "2.0.0",
-  "description": "Browser page action button that deletes cookies, local storage, browsing history and download history for the website you’re visiting.",
-  "main": "npm run build",
-  "config": {
-    "webpack": "webpack --devtool source-map --config webpack.config.ts"
-  },
-  "scripts": {
-    "lint": "tslint -p . --fix",
-    "tag": "git tag $npm_package_version --force && git push origin $npm_package_version --force",
-    "build": "npm run firefox.build && npm run chrome.build",
-    "webpack": "webpack --devtool source-map --config webpack.config.ts",
-    "chrome.dev": "cross-env BROWSER=chrome npm run webpack -- --watch --mode development",
-    "chrome.build": "cross-env BROWSER=chrome npm run webpack -- --mode production",
-    "firefox.dev": "cross-env BROWSER=firefox npm run webpack -- --watch --mode development",
-    "firefox.build": "cross-env BROWSER=firefox npm run webpack -- --mode production"
-  },
-  "devDependencies": {
-    "cross-env": "^7.0.3"
-  },
-  "repository": {
-    "type": "git",
-    "url": "git+https://github.com/blaise-io/forget-about-this-site.git"
-  },
-  "author": "Blaise Kal <blaisekal@gmail.com>",
-  "license": "MIT",
-  "bugs": {
-    "url": "https://github.com/blaise-io/forget-about-this-site/issues"
-  },
-  "homepage": "https://github.com/blaise-io/forget-about-this-site#readme",
-  "dependencies": {
-    "@types/clean-webpack-plugin": "2.0.2",
-    "@types/copy-webpack-plugin": "10.1.3",
-    "@types/firefox-webext-browser": "120.0.4",
-    "@types/html-webpack-plugin": "3.2.9",
-    "@types/node": "24.3.0",
-    "@types/webpack": "5.28.5",
-    "clean-webpack-plugin": "4.0.0",
-    "copy-webpack-plugin": "13.0.1",
-    "core-js": "3.45.1",
-    "file-loader": "6.2.0",
-    "html-webpack-plugin": "5.6.4",
-    "mini-css-extract-plugin": "2.9.4",
-    "tldts": "7.0.12",
-    "ts-loader": "9.5.4",
-    "ts-node": "10.9.2",
-    "tslint": "6.1.3",
-    "typescript": "5.9.2",
-    "webextension-polyfill": "0.12.0",
-    "webpack": "5.101.3",
-    "webpack-cli": "6.0.1",
-    "zip-webpack-plugin": "4.0.3"
-  }
+	"name": "forget-about-this-site-v3",
+	"version": "2.0.0",
+	"description": "Browser page action button that deletes cookies, local storage, browsing history and download history for the website you’re visiting.",
+	"main": "npm run build",
+	"config": {
+		"webpack": "webpack --devtool source-map --config webpack.config.ts"
+	},
+	"scripts": {
+		"lint": "eslint --ext .ts,.tsx --fix .",
+		"format": "prettier --write .",
+		"tag": "git tag $npm_package_version --force && git push origin $npm_package_version --force",
+		"build": "npm run firefox.build && npm run chrome.build",
+		"webpack": "webpack --devtool source-map --config webpack.config.ts",
+		"chrome.dev": "cross-env BROWSER=chrome npm run webpack -- --watch --mode development",
+		"chrome.build": "cross-env BROWSER=chrome npm run webpack -- --mode production",
+		"firefox.dev": "cross-env BROWSER=firefox npm run webpack -- --watch --mode development",
+		"firefox.build": "cross-env BROWSER=firefox npm run webpack -- --mode production"
+	},
+	"devDependencies": {
+		"cross-env": "^10.0.0",
+		"eslint": "^9.34.0",
+		"@typescript-eslint/parser": "^8.42.0",
+		"@typescript-eslint/eslint-plugin": "^8.42.0",
+		"eslint-config-prettier": "^10.1.8",
+		"eslint-plugin-prettier": "^5.5.4",
+		"prettier": "^3.6.2"
+	},
+	"repository": {
+		"type": "git",
+		"url": "git+https://github.com/blaise-io/forget-about-this-site.git"
+	},
+	"author": "Blaise Kal <blaisekal@gmail.com>",
+	"license": "MIT",
+	"bugs": {
+		"url": "https://github.com/blaise-io/forget-about-this-site/issues"
+	},
+	"homepage": "https://github.com/blaise-io/forget-about-this-site#readme",
+	"dependencies": {
+		"@types/clean-webpack-plugin": "2.0.2",
+		"@types/copy-webpack-plugin": "10.1.3",
+		"@types/firefox-webext-browser": "120.0.4",
+		"@types/html-webpack-plugin": "3.2.9",
+		"@types/node": "24.3.0",
+		"@types/webpack": "5.28.5",
+		"clean-webpack-plugin": "4.0.0",
+		"copy-webpack-plugin": "13.0.1",
+		"core-js": "3.45.1",
+		"file-loader": "6.2.0",
+		"html-webpack-plugin": "5.6.4",
+		"mini-css-extract-plugin": "2.9.4",
+		"tldts": "7.0.12",
+		"ts-loader": "9.5.4",
+		"ts-node": "10.9.2",
+		"typescript": "5.9.2",
+		"webextension-polyfill": "0.12.0",
+		"webpack": "5.101.3",
+		"webpack-cli": "6.0.1",
+		"zip-webpack-plugin": "4.0.3"
+	}
 }

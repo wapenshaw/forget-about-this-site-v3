@@ -8,4 +8,4 @@ export default {
   closeSameDomainTabs: false,
   showNotification: true,
   refreshPage: false,
-};
+}
