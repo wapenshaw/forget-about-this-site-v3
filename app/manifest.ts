@@ -35,7 +35,7 @@ const manifest = {
 if (process.env.BROWSER === 'firefox') {
 	manifest.applications = {
 		gecko: {
-			id: `${process.env.npm_package_name}@blaise.io`,
+			id: `${process.env.npm_package_name}@wapenshaw.github.io`,
 		},
 	}
 }

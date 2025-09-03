@@ -28,14 +28,14 @@
 	},
 	"repository": {
 		"type": "git",
-		"url": "git+https://github.com/blaise-io/forget-about-this-site.git"
+		"url": "git+https://github.com/wapenshaw/forget-about-this-site-v3.git"
 	},
-	"author": "Blaise Kal <blaisekal@gmail.com>",
+	"author": "Siddharth Abbineni",
 	"license": "MIT",
 	"bugs": {
-		"url": "https://github.com/blaise-io/forget-about-this-site/issues"
+		"url": "https://github.com/wapenshaw/forget-about-this-site-v3/issues"
 	},
-	"homepage": "https://github.com/blaise-io/forget-about-this-site#readme",
+	"homepage": "https://github.com/wapenshaw/forget-about-this-site-v3#readme",
 	"dependencies": {
 		"@types/clean-webpack-plugin": "2.0.2",
 		"@types/copy-webpack-plugin": "10.1.3",
