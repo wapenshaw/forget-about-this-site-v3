@@ -1,7 +1,6 @@
 import { CleanWebpackPlugin } from 'clean-webpack-plugin'
 import * as CopyWebpackPlugin from 'copy-webpack-plugin'
 import * as HtmlWebpackPlugin from 'html-webpack-plugin'
-import * as MiniCssExtractPlugin from 'mini-css-extract-plugin'
 import { resolve } from 'path'
 import * as webpack from 'webpack'
 import * as ZipPlugin from 'zip-webpack-plugin'
@@ -62,9 +61,6 @@ const config: webpack.Configuration = {
 			npm_package_version: '',
 			npm_package_description: '',
 			npm_package_homepage: '',
-		}),
-		new MiniCssExtractPlugin({
-			filename: '[name].css',
 		}),
 		new HtmlWebpackPlugin({
 			chunks: ['options'],
